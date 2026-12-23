@@ -1,0 +1,6 @@
+url: http://127.0.0.1:1
+http_timeout: 5
+host: 127.0.0.1
+port: 2222
+tcp_timeout: 5
+log: examples/sample.log
