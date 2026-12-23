@@ -1,14 +1,8 @@
 import argparse
-
 import logging
-
- 
 
 import requests
 
- 
-
- 
 
 def check_url(url: str) -> int:
 
@@ -18,9 +12,6 @@ def check_url(url: str) -> int:
 
     return response.status_code
 
- 
-
- 
 
 parser = argparse.ArgumentParser()
 
@@ -28,12 +19,9 @@ parser.add_argument("url")
 
 args = parser.parse_args()
 
- 
 
 try:
-
     print(check_url(args.url))
 
 except requests.RequestException as error:
-
-    logging.error("HTTP check failed: %s", error)
+    logging.getLogger(__name__).error("HTTP check failed: %s", error)
